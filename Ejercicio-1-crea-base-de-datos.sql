@@ -1,0 +1,1 @@
+-- se crea la base de datos en PHP my admin
